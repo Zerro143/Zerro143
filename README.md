@@ -128,7 +128,7 @@ Experience with endpoint administration, application management, technology eval
 ## Professional Experience
 
 ### Network & System Engineer — Mangalam Information Technology
-*Employment dates: To be updated*
+*May 2026 - till Date*
 
 Working across enterprise infrastructure, system administration, networking, and IT operations.
 
@@ -140,7 +140,7 @@ Working across enterprise infrastructure, system administration, networking, and
 - Coordinate infrastructure changes, security improvements, and operational support.
 
 ### Senior System Administrator — Novotion Services LLP
-*Employment dates: To be updated*
+*Oct 2025 - April 2026*
 
 Focused on IT infrastructure management, endpoint governance, technology evaluation, and operational coordination.
 
